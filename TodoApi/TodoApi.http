@@ -1,0 +1,42 @@
+﻿@TodoApi_HostAddress = https://localhost:7022
+
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name":"feed fish",
+  "isComplete":true
+}
+###
+
+GET {{TodoApi_HostAddress}}/todoitems
+
+###
+
+
+GET {{TodoApi_HostAddress}}/todoitems/1
+
+###
+
+PUT {{TodoApi_HostAddress}}/todoitems/1
+Content-Type: application/json
+
+{
+  "name": "run errands",
+  "isComplete": false
+}
+###
+
+@id=0
+PATCH {{TodoApi_HostAddress}}/todoitems/1
+Content-Type: application/json
+
+{
+  "name" : "run errands"
+}
+
+###
+
+DELETE {{TodoApi_HostAddress}}/todoitems/1
+
+###

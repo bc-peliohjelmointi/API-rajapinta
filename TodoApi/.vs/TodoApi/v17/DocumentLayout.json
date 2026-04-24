@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Tiedostot\\API rajapinta\\TodoApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|c:\\tiedostot\\api rajapinta\\todoapi\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|solutionrelative:todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|c:\\tiedostot\\api rajapinta\\todoapi\\tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|solutionrelative:tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|c:\\tiedostot\\api rajapinta\\todoapi\\todopatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|solutionrelative:todopatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|c:\\tiedostot\\api rajapinta\\todoapi\\todoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|solutionrelative:todoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|c:\\tiedostot\\api rajapinta\\todoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37F82AD3-CB09-4774-B96F-7F6A39596DCC}|TodoApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoPatchDto.cs",
+              "DocumentMoniker": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoPatchDto.cs",
+              "RelativeDocumentMoniker": "TodoPatchDto.cs",
+              "ToolTip": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoPatchDto.cs",
+              "RelativeToolTip": "TodoPatchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:32:45.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoApi.http",
+              "DocumentMoniker": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoApi.http",
+              "RelativeDocumentMoniker": "TodoApi.http",
+              "ToolTip": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoApi.http",
+              "RelativeToolTip": "TodoApi.http",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-24T07:55:19.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoDb.cs",
+              "DocumentMoniker": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoDb.cs",
+              "RelativeDocumentMoniker": "TodoDb.cs",
+              "ToolTip": "C:\\Tiedostot\\API rajapinta\\TodoApi\\TodoDb.cs",
+              "RelativeToolTip": "TodoDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:45:07.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Todo.cs",
+              "DocumentMoniker": "C:\\Tiedostot\\API rajapinta\\TodoApi\\Todo.cs",
+              "RelativeDocumentMoniker": "Todo.cs",
+              "ToolTip": "C:\\Tiedostot\\API rajapinta\\TodoApi\\Todo.cs",
+              "RelativeToolTip": "Todo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:41:42.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Tiedostot\\API rajapinta\\TodoApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Tiedostot\\API rajapinta\\TodoApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T07:16:37.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
